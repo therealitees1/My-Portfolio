@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Itohowo Nkanang - Software Engineer Portfolio. Motivated software engineer specializing in building responsive web applications, REST APIs, and data-driven systems using C#, ASP.NET Core, TypeScript, React, and Next.js.">
+    <meta name="keywords"
+        content="Itohowo Nkanang, Software Engineer, .NET Developer, ASP.NET Core, React, Next.js, TypeScript, C#, Portfolio, Developer Uyo, Nigeria Developer">
+    <meta name="author" content="Itohowo Nkanang">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/therealitees1">
+    <meta property="og:title" content="Itohowo Nkanang | Software Engineer">
+    <meta property="og:description"
+        content="Explore my projects, skills, and professional experience in full-stack software development (.NET, React, Next.js, C#, TypeScript).">
+    <meta property="og:image" content="assets/profile.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Itohowo Nkanang | Software Engineer">
+    <meta property="twitter:description"
+        content="Explore my projects, skills, and professional experience in full-stack software development (.NET, React, Next.js, C#, TypeScript).">
+    <meta property="twitter:image" content="assets/profile.png">
+
+    <title>Itohowo Nkanang | Software Engineer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Background Blur Decorative Blobs -->
+    <div class="blob blob-1" id="decorative-blob-1"></div>
+    <div class="blob blob-2" id="decorative-blob-2"></div>
+    <div class="blob blob-3" id="decorative-blob-3"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="main-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo-link" id="logo">
+                <span class="logo-text">Therealitees<span class="logo-accent">.</span></span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="nav-toggle" id="nav-toggle-btn" aria-label="Toggle navigation menu">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu-bar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#about" class="nav-link active" id="nav-link-about">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link" id="nav-link-projects">Projects</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link" id="nav-link-experience">Experience</a>
+                    </li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Action Area (Theme & Contact) -->
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Light or Dark Mode">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <a href="#contact" class="btn btn-secondary btn-nav-action" id="nav-cta-btn">Get In Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-pretitle">Welcome to my space</span>
+                    <h1 class="hero-title" id="hero-main-title">
+                        Hi, I'm <span class="gradient-text">Itohowo Nkanang</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Software Engineer</h2>
+                    <p class="hero-description">
+                        Motivated developer with practical experience building responsive web applications, REST APIs,
+                        and data-driven systems. I specialize in leveraging <strong>C#, .NET Core, React, Next.js, and
+                            TypeScript</strong> to deliver clean, scalable, and high-performance solutions.
+                    </p>
+                    <div class="hero-actions-group">
+                        <a href="#projects" class="btn btn-primary" id="hero-view-work-btn">
+                            <span>View My Work</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="assets/cv.pdf" class="btn btn-outline" download id="hero-download-cv-btn">
+                            <span>Download CV</span>
+                            <i data-lucide="download"></i>
+                        </a>
+                    </div>
+
+                    <!-- Quick Stats/Socials -->
+                    <div class="hero-footer">
+                        <div class="social-links">
+                            <a href="https://github.com/therealitees1" target="_blank" rel="noopener"
+                                aria-label="GitHub Profile" id="hero-social-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                            </a>
+                            <a href="https://linkedin.com/in/itohowonkanang" target="_blank" rel="noopener"
+                                aria-label="LinkedIn Profile" id="hero-social-linkedin">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                            <a href="mailto:itohowonkanang@gmail.com" aria-label="Email Me" id="hero-social-email">
+                                <i data-lucide="mail"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Photo Area -->
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-container">
+                        <div class="image-overlay"></div>
+                        <img src="assets/profile.png" alt="Itohowo Nkanang smiling" class="profile-img"
+                            id="hero-profile-image">
+                    </div>
+                    <!-- Decorative Floating Elements -->
+                    <div class="floating-card card-1" id="float-card-dotnet">
+                        <i data-lucide="code" class="icon-dotnet"></i>
+                        <div>
+                            <h4>.NET Core</h4>
+                            <p>Backend Expert</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2" id="float-card-react">
+                        <i data-lucide="atom" class="icon-react"></i>
+                        <div>
+                            <h4>React & Next.js</h4>
+                            <p>Interactive UIs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Strengths Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <span class="section-tagline">About Me</span>
+                <h2 class="section-title">Driven by Quality & Innovation</h2>
+
+                <div class="about-grid">
+                    <div class="about-text-card">
+                        <h3>My Story</h3>
+                        <p>
+                            I am a software engineering trainee currently completing intensive training under the
+                            mentorship of Augustine Emeka at Tclassified. My passion lies in constructing clean,
+                            maintainable, and efficient architectures, starting from SQL database designs up to
+                            responsive frontend interactions.
+                        </p>
+                        <p>
+                            Having worked hands-on with both .NET APIs and React/Next.js frameworks, I possess the
+                            unique capacity to connect robust server-side infrastructures with interactive and aesthetic
+                            user experiences. I thrive on problem-solving, debugging complex logic, and writing readable
+                            code.
+                        </p>
+                    </div>
+
+                    <div class="strengths-wrapper">
+                        <h3>Core Strengths</h3>
+                        <div class="strengths-grid">
+                            <div class="strength-card" id="strength-problem-solving">
+                                <div class="strength-icon"><i data-lucide="cpu"></i></div>
+                                <h4>Problem-solving</h4>
+                                <p>Analyzing complex logic issues and finding optimal, performant software solutions.
+                                </p>
+                            </div>
+                            <div class="strength-card" id="strength-teamwork">
+                                <div class="strength-icon"><i data-lucide="users"></i></div>
+                                <h4>Teamwork</h4>
+                                <p>Communicating constructively and managing source control seamlessly via Git/GitHub.
+                                </p>
+                            </div>
+                            <div class="strength-card" id="strength-attention">
+                                <div class="strength-icon"><i data-lucide="eye"></i></div>
+                                <h4>Attention to detail</h4>
+                                <p>Refining pixel layouts, edge-case validations, and code readability meticulously.</p>
+                            </div>
+                            <div class="strength-card" id="strength-learning">
+                                <div class="strength-icon"><i data-lucide="sparkles"></i></div>
+                                <h4>Willingness to learn</h4>
+                                <p>Rapidly adopting new technologies, frameworks, and structural design patterns.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="section-container">
+                <span class="section-tagline">My Skills</span>
+                <h2 class="section-title">Technical Expertise</h2>
+
+                <div class="skills-container-grid">
+                    <!-- Languages -->
+                    <div class="skills-category-card" id="skills-cat-languages">
+                        <div class="category-header">
+                            <i data-lucide="terminal"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span>C#</span><span class="skill-level">Expert</span></li>
+                            <li><span>TypeScript</span><span class="skill-level">Advanced</span></li>
+                            <li><span>JavaScript</span><span class="skill-level">Advanced</span></li>
+                            <li><span>SQL</span><span class="skill-level">Advanced</span></li>
+                            <li><span>HTML5 & CSS3</span><span class="skill-level">Expert</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-category-card" id="skills-cat-backend">
+                        <div class="category-header">
+                            <i data-lucide="server"></i>
+                            <h3>Backend</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span>.NET & ASP.NET Core</span><span class="skill-level">Expert</span></li>
+                            <li><span>Web API / REST API</span><span class="skill-level">Expert</span></li>
+                            <li><span>Entity Framework Core</span><span class="skill-level">Advanced</span></li>
+                            <li><span>Node.js</span><span class="skill-level">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skills-category-card" id="skills-cat-frontend">
+                        <div class="category-header">
+                            <i data-lucide="layout"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span>React</span><span class="skill-level">Advanced</span></li>
+                            <li><span>Next.js</span><span class="skill-level">Advanced</span></li>
+                            <li><span>Tailwind CSS</span><span class="skill-level">Advanced</span></li>
+                            <li><span>Responsive Design</span><span class="skill-level">Expert</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Databases & Tools -->
+                    <div class="skills-category-card" id="skills-cat-databases-tools">
+                        <div class="category-header">
+                            <i data-lucide="database"></i>
+                            <h3>Databases & Tools</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span>SQL Server</span><span class="skill-level">Advanced</span></li>
+                            <li><span>MongoDB & MySQL</span><span class="skill-level">Intermediate</span></li>
+                            <li><span>Git & GitHub</span><span class="skill-level">Expert</span></li>
+                            <li><span>VS Code & Visual Studio</span><span class="skill-level">Advanced</span></li>
+                            <li><span>Postman</span><span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="section-container">
+                <span class="section-tagline">My Works</span>
+                <h2 class="section-title">Selected Projects</h2>
+
+                <!-- Projects Filter -->
+                <div class="projects-filter-bar">
+                    <button class="filter-btn active" data-filter="all" id="filter-btn-all">All Projects</button>
+                    <button class="filter-btn" data-filter="dotnet" id="filter-btn-dotnet">.NET / Backend</button>
+                    <button class="filter-btn" data-filter="react" id="filter-btn-react">React & Next.js</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-container">
+
+                    <!-- Project 1: Student Management System -->
+                    <article class="project-card" data-category="dotnet" id="project-sms">
+                        <div class="project-header">
+                            <span class="project-category">Full Stack</span>
+                            <div class="project-icon-box">
+                                <i data-lucide="graduation-cap"></i>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Student Management System</h3>
+                        <p class="project-description">
+                            Built a responsive administrative dashboard for managing students, lecturers, and courses.
+                            Features include deep dashboard analytics, secure logins, and validation layers.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">ASP.NET Core</span>
+                            <span class="tag">React</span>
+                            <span class="tag">SQL Server</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Responsive dashboard for managing administrative records</li>
+                            <li>REST API endpoints built using ASP.NET Core & Entity Framework</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/therealitees1" target="_blank" rel="noopener"
+                                class="project-link" aria-label="SMS Project GitHub" id="project-sms-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> Code
+                            </a>
+                            <span class="project-link-disabled">
+                                <i data-lucide="external-link"></i> Live Demo
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: E-Commerce / Marketplace -->
+                    <article class="project-card" data-category="react" id="project-ecommerce">
+                        <div class="project-header">
+                            <span class="project-category">Full Stack</span>
+                            <div class="project-icon-box">
+                                <i data-lucide="shopping-bag"></i>
+                            </div>
+                        </div>
+                        <h3 class="project-title">E-Commerce Marketplace</h3>
+                        <p class="project-description">
+                            Developed a multi-vendor product marketplace with listing, user registration, shopping
+                            carts, location services, and full order-management capability.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">.NET API</span>
+                            <span class="tag">findamnow.com</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Product listings, locators, and dynamic order management</li>
+                            <li>Reusable components with strict client-side validation</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/therealitees1" target="_blank" rel="noopener"
+                                class="project-link" aria-label="E-Commerce Project GitHub"
+                                id="project-ecommerce-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> Code
+                            </a>
+                            <a href="http://findamnow.com" target="_blank" rel="noopener" class="project-link"
+                                aria-label="E-Commerce Live Demo" id="project-ecommerce-live">
+                                <i data-lucide="external-link"></i> Live (findamnow.com)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Personal Portfolio Website -->
+                    <article class="project-card" data-category="react" id="project-portfolio">
+                        <div class="project-header">
+                            <span class="project-category">Frontend</span>
+                            <div class="project-icon-box">
+                                <i data-lucide="user"></i>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Personal Portfolio</h3>
+                        <p class="project-description">
+                            A highly responsive and mobile-friendly portfolio designed to exhibit my projects, technical
+                            skill categories, training background, and interactive contact systems.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML / CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">ASP.NET Core</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Clean aesthetic theme toggler (Dark / Light Mode)</li>
+                            <li>Optimized performance and SEO-focused meta descriptors</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/therealitees1" target="_blank" rel="noopener"
+                                class="project-link" aria-label="Portfolio Project GitHub"
+                                id="project-portfolio-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> Code
+                            </a>
+                            <a href="#hero" class="project-link" id="project-portfolio-live">
+                                <i data-lucide="external-link"></i> Live Demo
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Simple Authentication Dashboard -->
+                    <article class="project-card" data-category="dotnet" id="project-auth">
+                        <div class="project-header">
+                            <span class="project-category">Security</span>
+                            <div class="project-icon-box">
+                                <i data-lucide="lock"></i>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Simple Auth Dashboard</h3>
+                        <p class="project-description">
+                            Implemented secure user registration, JWT token-based login, and protected dashboard paths.
+                            Backend connection saves credentials securely using encryption.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">ASP.NET Core Web API</span>
+                            <span class="tag">SQL Server</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Protected client-side dashboard pages with state validation</li>
+                            <li>Connected front-end form elements to secure API backend routes</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/therealitees1" target="_blank" rel="noopener"
+                                class="project-link" aria-label="Auth Project GitHub" id="project-auth-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> Code
+                            </a>
+                            <span class="project-link-disabled">
+                                <i data-lucide="external-link"></i> Live Demo
+                            </span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience-section" id="experience">
+            <div class="section-container">
+                <span class="section-tagline">Training & Experience</span>
+                <h2 class="section-title">My Professional Journey</h2>
+
+                <div class="timeline" id="experience-timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">January, 2026 - Present</div>
+                        <div class="timeline-card">
+                            <span class="role-badge">Active Program</span>
+                            <h3 class="timeline-role">Software Development Trainee</h3>
+                            <h4 class="timeline-company">Tclassified (Mentorship Program)</h4>
+                            <p class="timeline-details">
+                                Currently completing hands-on training under the direct mentorship of <strong>Augustine
+                                    Emeka</strong>. The training encompasses full-stack software development topics
+                                including:
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li><strong>Frontend Development:</strong> React, Next.js, and CSS styling layouts</li>
+                                <li><strong>Backend Development:</strong> C#, .NET Core, Web APIs, and Entity Framework
+                                </li>
+                                <li><strong>Database Management:</strong> Designing and querying SQL Server Databases
+                                </li>
+                                <li><strong>Software Engineering Practices:</strong> Version control using Git, project
+                                    structures, and collaborative software pipelines</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <span class="section-tagline">Get In Touch</span>
+                <h2 class="section-title">Let's Create Something Great</h2>
+
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-panel">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out to discuss project ideas, opportunities, or mentorship. I am always
+                            open to connecting.</p>
+
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon"><i data-lucide="mail"></i></div>
+                                <div class="info-details">
+                                    <span>Email Me</span>
+                                    <a href="mailto:itohowonkanang@gmail.com"
+                                        id="contact-info-email">itohowonkanang@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i data-lucide="phone"></i></div>
+                                <div class="info-details">
+                                    <span>Call / WhatsApp</span>
+                                    <a href="tel:+2348154526640" id="contact-info-phone">08154526640</a> / <a
+                                        href="tel:+2348083495558">08083495558</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="info-details">
+                                    <span>Location</span>
+                                    <p id="contact-info-location">Uyo, Akwa Ibom State, Nigeria</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Connection Profiles -->
+                        <div class="social-connection-bar">
+                            <a href="https://linkedin.com/in/itohowonkanang" target="_blank" rel="noopener"
+                                class="social-icon-btn" aria-label="Connect on LinkedIn" id="contact-info-linkedin">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                            <a href="https://github.com/therealitees1" target="_blank" rel="noopener"
+                                class="social-icon-btn" aria-label="View Github Repositories" id="contact-info-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="mail" class="input-icon"></i>
+                                    <input type="email" id="contact-email" name="email" placeholder="john@example.com"
+                                        required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Your Message</label>
+                                <textarea id="contact-message" name="message" rows="5"
+                                    placeholder="Hi Itohowo, I would like to talk about..." required></textarea>
+                                <span class="error-msg" id="message-error">Please enter your message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="contact-submit-btn">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+
+                            <!-- Form Status Message -->
+                            <div class="form-status" id="form-status-msg"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#hero" class="logo-link">
+                    <span class="logo-text">Therealitees<span class="logo-accent">.</span></span>
+                </a>
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Itohowo Nkanang. All rights reserved.</p>
+                <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll back to top">
+                    <i data-lucide="arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
